@@ -3,10 +3,22 @@
   "mcpServers": {
     "appinstitute": {
       "type": "streamable-http",
-      "url": "https://wywxzbpuciavotvckkno.supabase.co/functions/v1/mcp-server",
+      "url": "https://mcp.appbuild.diy/mcp",
       "headers": {
         "Authorization": "Bearer ${APPINSTITUTE_API_KEY}"
       }
     }
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
