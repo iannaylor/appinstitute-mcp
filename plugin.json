@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "appinstitute",
+  "version": "1.0.0",
+  "description": "The AppBuild.diy MCP server, presented on AppInstitute, connects ChatGPT, Claude or Cursor to your AppBuild.diy account. Describe a business and the assistant researches it, picks the right features, builds the app, brands it, sends push notifications and prepares the store listing. It can also wrap a deployed Lovable, Bolt or Replit project as a native app.",
+  "author": {
+    "name": "AppInst Ltd",
+    "url": "https://appinstitute.com/mcp/"
+  },
+  "homepage": "https://appinstitute.com/mcp/",
+  "license": "MIT",
+  "keywords": [
+    "app-builder",
+    "no-code",
+    "mobile-apps",
+    "push-notifications",
+    "mcp"
+  ]
+}

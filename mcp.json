@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "appinstitute": {
+      "type": "streamable-http",
+      "url": "https://wywxzbpuciavotvckkno.supabase.co/functions/v1/mcp-server",
+      "headers": {
+        "Authorization": "Bearer ${APPINSTITUTE_API_KEY}"
+      }
+    }
+  }
+}

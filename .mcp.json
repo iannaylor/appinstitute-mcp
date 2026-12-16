@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "appinstitute": {
+      "url": "https://wywxzbpuciavotvckkno.supabase.co/functions/v1/mcp-server",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
